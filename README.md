@@ -74,15 +74,21 @@ Experiments:
 
 ## How to run
 
-1. Download or clone this repo and open the folder
-2. Install the libraries:
+1. Clone the repository and open its root folder.
+2. Install the dependencies (Python 3.10 or later):
 
 ```bash
 pip install -r requirements.txt
 ```
 
-3. Download the data and put it in the `data/` folder, as explained in [data/README.md](data/README.md)
-4. Open `geomagnetic-storm-prediction.ipynb` in Jupyter and run all the cells
+3. Download the full solar-wind and Dst CSV files and save them in `data/` as `solar_wind.csv` and `dst_labels.csv`. See [data/README.md](data/README.md) for download instructions. The sample CSV is only for previewing the data; it is not large enough to run the analysis.
+4. Start Jupyter from the repository root, open `geomagnetic-storm-prediction.ipynb`, and run all cells:
+
+```bash
+jupyter lab
+```
+
+The notebook loads the CSV files from the repository's `data/` directory and uses the first 366 days of the `train_a` period. It reports a clear error if either full dataset file is missing.
 
 ## Files
 
