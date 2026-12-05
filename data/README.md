@@ -26,6 +26,8 @@ data/
 └── dst_labels.csv          (you download this)
 ```
 
+Use those exact lowercase filenames so the notebook can find the downloaded files.
+
 ## The files
 
 ### solar_wind.csv
